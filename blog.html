@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Resources - Edicure</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Handlee&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Edicure
+            </a>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Academic</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Faculties</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link active">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="btn btn-primary">Login</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Header & Search -->
+        <section class="section-padding" style="padding-bottom: 20px;">
+            <div class="container">
+                <h1>Study Resources</h1>
+                <p>Expert-curated handwritten notes, comprehensive worksheets, and real past papers.</p>
+
+                <div class="search-bar" style="margin: 30px 0; max-width: 600px; position: relative;">
+                    <input type="text" placeholder="Search by subject, topic or chapter..."
+                        style="width: 100%; padding: 15px 45px 15px 20px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem;">
+                    <i class="fa-solid fa-magnifying-glass"
+                        style="position: absolute; right: 20px; top: 18px; color: #aaa;"></i>
+                </div>
+
+                <!-- Filters -->
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="#" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">All Classes</a>
+                    <a href="#" style="padding: 8px 16px; color: #666; font-weight: 500;">Class 6</a>
+                    <a href="#" style="padding: 8px 16px; color: #666; font-weight: 500;">Class 7</a>
+                    <a href="#" style="padding: 8px 16px; color: #666; font-weight: 500;">Class 8</a>
+                    <a href="#" style="padding: 8px 16px; color: #666; font-weight: 500;">Class 9</a>
+                    <a href="#" style="padding: 8px 16px; color: #666; font-weight: 500;">Class 10</a>
+                </div>
+
+                <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                    <span class="tag" style="background:var(--primary-blue); color:white;">Mathematics</span>
+                    <span class="tag" style="background:#fff; border:1px solid #eee; color:#666;">Physics</span>
+                    <span class="tag" style="background:#fff; border:1px solid #eee; color:#666;">Chemistry</span>
+                    <span class="tag" style="background:#fff; border:1px solid #eee; color:#666;">Biology</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Handwritten Notes -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="header-flex">
+                    <h3><i class="fa-solid fa-pen-fancy" style="color: var(--primary-blue);"></i> Handwritten Notes</h3>
+                    <a href="#" class="link-arrow">View All</a>
+                </div>
+
+                <div class="grid-3">
+                    <!-- Note 1 -->
+                    <div class="resource-card">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                            <div class="file-icon"
+                                style="color: #e11d48; background: #ffe4e6; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius:8px;">
+                                <i class="fa-solid fa-file-pdf"></i>
+                            </div>
+                            <small style="color:#999;">PDF • 2.4 MB</small>
+                        </div>
+                        <h4>Algebra Foundations - Ch 1</h4>
+                        <p style="font-size: 0.85rem;">Comprehensive notes with solved examples.</p>
+                        <a href="#" class="btn btn-primary btn-block"
+                            style="border-radius: 4px; padding: 8px; font-size: 0.9rem;"><i
+                                class="fa-solid fa-download"></i> Download</a>
+                    </div>
+
+                    <!-- Note 2 -->
+                    <div class="resource-card">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                            <div class="file-icon"
+                                style="color: #2563eb; background: #dbeafe; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius:8px;">
+                                <i class="fa-solid fa-file-word"></i>
+                            </div>
+                            <small style="color:#999;">DOC • 1.1 MB</small>
+                        </div>
+                        <h4>Light Reflection & Refraction</h4>
+                        <p style="font-size: 0.85rem;">Summary tables for convex/concave mirrors.</p>
+                        <a href="#" class="btn btn-primary btn-block"
+                            style="border-radius: 4px; padding: 8px; font-size: 0.9rem;"><i
+                                class="fa-solid fa-download"></i> Download</a>
+                    </div>
+
+                    <!-- Note 3 -->
+                    <div class="resource-card">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                            <div class="file-icon"
+                                style="color: #ea580c; background: #ffedd5; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius:8px;">
+                                <i class="fa-solid fa-file-image"></i>
+                            </div>
+                            <small style="color:#999;">JPG • 3.5 MB</small>
+                        </div>
+                        <h4>The Rise of Nationalism</h4>
+                        <p style="font-size: 0.85rem;">Visual timeline and key figure mind maps.</p>
+                        <a href="#" class="btn btn-primary btn-block"
+                            style="border-radius: 4px; padding: 8px; font-size: 0.9rem;"><i
+                                class="fa-solid fa-download"></i> Download</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Worksheets -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="header-flex">
+                    <h3><i class="fa-solid fa-file-lines" style="color: var(--primary-blue);"></i> Practice Worksheets
+                    </h3>
+                    <a href="#" class="link-arrow">View All</a>
+                </div>
+
+                <div class="grid-3">
+                    <!-- Worksheet 1 -->
+                    <div class="resource-card" style="border: 1px solid #e0e0e0; box-shadow: none;">
+                        <span class="tag"
+                            style="background:#e0e7ff; color:var(--primary-blue); font-size:0.7rem; margin-bottom:10px;">MATHS</span>
+                        <h4>Mental Math Drills - Set A</h4>
+                        <p style="font-size: 0.85rem;">30 Daily calculation exercises.</p>
+                        <a href="#" class="btn btn-outline btn-block"
+                            style="padding: 8px; font-size: 0.9rem;">Download</a>
+                    </div>
+
+                    <!-- Worksheet 2 -->
+                    <div class="resource-card" style="border: 1px solid #e0e0e0; box-shadow: none;">
+                        <span class="tag"
+                            style="background:#ffedd5; color:#c2410c; font-size:0.7rem; margin-bottom:10px;">CHEMISTRY</span>
+                        <h4>Chemical Reactions Practice</h4>
+                        <p style="font-size: 0.85rem;">Equation balancing and type identification.</p>
+                        <a href="#" class="btn btn-outline btn-block"
+                            style="padding: 8px; font-size: 0.9rem;">Download</a>
+                    </div>
+
+                    <!-- Worksheet 3 -->
+                    <div class="resource-card" style="border: 1px solid #e0e0e0; box-shadow: none;">
+                        <span class="tag"
+                            style="background:#dcfce7; color:#15803d; font-size:0.7rem; margin-bottom:10px;">PHYSICS</span>
+                        <h4>Advanced Calculus Module</h4>
+                        <p style="font-size: 0.85rem;">Challenging problems for Olympiad level.</p>
+                        <a href="#" class="btn btn-outline btn-block"
+                            style="padding: 8px; font-size: 0.9rem;">Download</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Previous Year Papers (Table/List) -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <h3><i class="fa-solid fa-clock-rotate-left" style="color: var(--primary-blue);"></i> Previous Year
+                    Papers</h3>
+                <div
+                    style="background: white; border-radius: 12px; overflow: hidden; margin-top: 20px; box-shadow: var(--shadow-sm);">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead style="background: #f8f9fa;">
+                            <tr>
+                                <th style="text-align: left; padding: 15px 20px;">Exam / Year</th>
+                                <th style="text-align: left; padding: 15px 20px;">Subject</th>
+                                <th style="text-align: left; padding: 15px 20px;">Class</th>
+                                <th style="text-align: right; padding: 15px 20px;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px 20px; font-weight: 600;">CBSE Board 2023</td>
+                                <td style="padding: 15px 20px;">Mathematics</td>
+                                <td style="padding: 15px 20px;">Class 10</td>
+                                <td style="padding: 15px 20px; text-align: right;"><a href="#"
+                                        style="color:var(--primary-blue); font-weight:600;">Download PDF</a></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px 20px; font-weight: 600;">ICSE Board 2023</td>
+                                <td style="padding: 15px 20px;">Physics</td>
+                                <td style="padding: 15px 20px;">Class 10</td>
+                                <td style="padding: 15px 20px; text-align: right;"><a href="#"
+                                        style="color:var(--primary-blue); font-weight:600;">Download PDF</a></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #eee;">
+                                <td style="padding: 15px 20px; font-weight: 600;">CBSE Board 2022</td>
+                                <td style="padding: 15px 20px;">English Literature</td>
+                                <td style="padding: 15px 20px;">Class 12</td>
+                                <td style="padding: 15px 20px; text-align: right;"><a href="#"
+                                        style="color:var(--primary-blue); font-weight:600;">Download PDF</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Box -->
+        <section class="section-padding" style="background: var(--primary-blue); color: white; text-align: center;">
+            <div class="container">
+                <h2>Stuck on a problem?</h2>
+                <p style="color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto 30px;">Our expert tutors are
+                    available 24/7 in the Doubt Solving Forum. Get answers within 15 minutes.</p>
+                <a href="contact.html" class="btn btn-white" style="background: white; color: var(--primary-blue);">Ask
+                    a Doubt</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:white; margin-bottom: 20px; display:inline-block;">
+                        <i class="fa-solid fa-graduation-cap" style="color:var(--accent-gold);"></i>
+                        Edicure
+                    </a>
+                    <p style="color: #a0aec0;">
+                        The premier coaching destination for middle and secondary school students aiming for top
+                        academic honors.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Middle School (6-8)</a></li>
+                        <li><a href="services.html">Secondary School (9-10)</a></li>
+                        <li><a href="services.html">Sr. Secondary (11-12)</a></li>
+                        <li><a href="services.html">Competitive Exams</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Success Stories</a></li>
+                        <li><a href="blog.html">Study Material</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fa-solid fa-phone"></i> +91 7846940429</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@Edicure.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Khallikote, Odisha</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edicure Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
